@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#181118">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Kate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <audio id="birthdayAudio" loop preload="auto">
+    <source src="birthday.mp3.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">June celebration protocol</p>
+        <h1 id="hero-title">Happy Birthday, Kate</h1>
+        <p class="hero__note">Software engineer. Chaos coordinator. High-school day-one. The rare kind of friend who makes ordinary days feel lighter.</p>
+        <div class="hero__actions">
+          <button class="primary-action" id="giftButton" type="button">
+            <span aria-hidden="true">&#127873;</span>
+            Open surprise
+          </button>
+          <button class="icon-action" id="musicButton" type="button" aria-pressed="false">
+            <span class="music-icon" aria-hidden="true">&#9835;</span>
+            <span id="musicLabel">Play song</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage" aria-label="Birthday cake animation">
+        <div class="spark spark--one"></div>
+        <div class="spark spark--two"></div>
+        <div class="spark spark--three"></div>
+        <div class="cake">
+          <div class="candles">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="cake__top"></div>
+          <div class="cake__middle">KATE</div>
+          <div class="cake__base"></div>
+          <div class="cake__plate"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--status" aria-labelledby="status-title">
+      <div class="section-heading">
+        <p class="eyebrow">Live system check</p>
+        <h2 id="status-title">Kate.exe is wildly operational</h2>
+      </div>
+      <div class="status-grid">
+        <article class="status-card">
+          <span class="status-card__label">Energy</span>
+          <strong>Iconic</strong>
+          <div class="meter"><span style="--value: 94%"></span></div>
+        </article>
+        <article class="status-card">
+          <span class="status-card__label">Debug Style</span>
+          <strong>Laugh first</strong>
+          <div class="meter"><span style="--value: 88%"></span></div>
+        </article>
+        <article class="status-card">
+          <span class="status-card__label">Friendship Uptime</span>
+          <strong>High school+</strong>
+          <div class="meter"><span style="--value: 100%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="band band--letter" aria-labelledby="letter-title">
+      <div class="letter-shell">
+        <div class="section-heading">
+          <p class="eyebrow">A note from Megane</p>
+          <h2 id="letter-title">For the friend who stayed golden</h2>
+        </div>
+        <p id="letter" class="letter" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="band band--evidence" aria-labelledby="evidence-title">
+      <div class="section-heading">
+        <p class="eyebrow">Evidence log</p>
+        <h2 id="evidence-title">Reasons the birthday committee approves</h2>
+      </div>
+      <div class="evidence-list">
+        <article>
+          <span>&#10003;</span>
+          <p>Writes code with calm hands and dangerous amounts of taste.</p>
+        </article>
+        <article>
+          <span>&#10003;</span>
+          <p>Can turn a stressful bug into a story everyone laughs about later.</p>
+        </article>
+        <article>
+          <span>&#10003;</span>
+          <p>Has the exact best-friend energy that makes people feel chosen.</p>
+        </article>
+        <article>
+          <span>&#10003;</span>
+          <p>Somehow makes fries, jokes, and chaos disappear at record speed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band band--compliment" aria-labelledby="compliment-title">
+      <div class="compliment-panel">
+        <div class="compliment-heading">
+          <p class="eyebrow">Birthday generator</p>
+          <h2 id="compliment-title">Today's Kate forecast</h2>
+        </div>
+        <p id="complimentText">High chance of joy, laughter, and being celebrated properly.</p>
+        <button class="primary-action primary-action--small" id="complimentButton" type="button">
+          <span aria-hidden="true">&#9889;</span>
+          New forecast
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__box">
+      <button class="modal__close" id="closeGift" type="button" aria-label="Close surprise">&times;</button>
+      <p class="eyebrow">Surprise unlocked</p>
+      <h2 id="modal-title">Kate, you are deeply loved.</h2>
+      <p>May this new year bring clean deploys, loud laughs, soft mornings, and every good thing you quietly deserve.</p>
+      <button class="primary-action primary-action--small" id="againButton" type="button">
+        <span aria-hidden="true">&#127881;</span>
+        More confetti
+      </button>
+    </div>
+  </div>
+
+  <footer>
+    Made with love by Megane
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
